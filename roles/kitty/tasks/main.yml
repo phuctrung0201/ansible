@@ -28,6 +28,12 @@
     dest: "~/.config/kitty/kitty.conf"
     backup: true
 
+- name: Deploy kitty quick access terminal config
+  copy:
+    src: quick-access-terminal.conf
+    dest: "~/.config/kitty/quick-access-terminal.conf"
+    backup: true
+
 - name: Remove ghostty after migrating to kitty
   community.general.homebrew:
     name: ghostty
