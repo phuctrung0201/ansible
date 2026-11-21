@@ -1,0 +1,10 @@
+- name: Tap the Search browser cask repository
+  community.general.homebrew_tap:
+    name: driceroland/tap
+    state: present
+
+- name: Install Search browser
+  community.general.homebrew:
+    name: driceroland/tap/search
+    state: present
+    install_options: cask
