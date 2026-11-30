@@ -55,28 +55,23 @@ default_workspace_count = 1
 "Alt + K" = { move_focus = "up" }
 "Alt + J" = { move_focus = "down" }
 
-"Alt + Shift + H" = { move_node = "left" }
-"Alt + Shift + L" = { move_node = "right" }
+"Alt + Shift + H" = { consume_or_expel_window = "left" }
+"Alt + Shift + L" = { consume_or_expel_window = "right" }
 "Alt + Shift + K" = { move_node = "up" }
 "Alt + Shift + J" = { move_node = "down" }
 
 "Alt + Tab" = "next_window"
 "Alt + Shift + Tab" = "prev_window"
 
-"Alt + Semicolon" = { consume_or_expel_window = "right" }
-"Alt + Shift + Semicolon" = { consume_or_expel_window = "left" }
-
-"Alt + BracketLeft" = { switch_preset_column_width = { backwards = true } }
-"Alt + BracketRight" = "switch_preset_column_width"
-"Alt + Shift + BracketLeft" = { resize_window_shrink = "vertical" }
-"Alt + Shift + BracketRight" = { resize_window_grow = "vertical" }
+"Alt + Semicolon" = { switch_preset_column_width = { backwards = false } }
+"Alt + Shift + Semicolon" = { switch_preset_column_width = { backwards = true } }
 
 
-"Alt + Quote" = "show_mission_control_current"
-"Alt + Shift + Quote" = "show_mission_control_all"
 
-"Alt + Backslash" = "toggle_fullscreen_within_gaps"
-"Alt + Shift + Backslash" = "toggle_window_floating"
+"Alt + Quote" = { resize_window_grow = "vertical" }
+"Alt + Shift + Quote" = { resize_window_shrink = "vertical" }
+"Alt + Backquote" = "show_mission_control_all"
+"Alt + Shift + Backquote" = "toggle_window_floating"
 
 "Alt + R" = "reload_config"
 "Alt + Q" = "save_and_exit"
