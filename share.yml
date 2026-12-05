@@ -6,8 +6,8 @@
 # reference these names directly and follow Catppuccin's official per-app themes.
 #
 # NOTE: the editor/terminal background is intentionally dropped to Crust (darker
-# than stock Base #1e1e2e). nvim mirrors this via color_overrides in
-# roles/nvim/.../colorscheme.lua; kitty uses `crust` for its background.
+# than stock Base #1e1e2e). kitty uses `crust` for its background; nvim uses
+# transparent_background (roles/nvim/.../colorscheme.lua) so it shows kitty's.
 theme:
   # ── Accents ──────────────────────────────────────────────────────────
   rosewater: "#f5e0dc"

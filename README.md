@@ -4,8 +4,7 @@ Personal **macOS** machine setup for:
 
 - [Fish](https://fishshell.com/) (default login shell — [Carapace](https://carapace.sh/) completions, [zoxide](https://github.com/ajeetdsouza/zoxide), vi mode, mise integration)
 - [mise](https://mise.jdx.dev/)
-- [Neovim](https://neovim.io/) with
-  [obsidian.nvim](https://github.com/obsidian-nvim/obsidian.nvim) integration
+- [Neovim](https://neovim.io/) with [LazyVim](https://www.lazyvim.org/) (Catppuccin Mocha, neo-tree float, language extras)
 - [Obsidian](https://obsidian.md/) (default theme with a managed Catppuccin Mocha CSS override)
 - [Rift](https://github.com/acsandmann/rift) (tiling WM, configured with the niri-style scrolling layout)
 - [JankyBorders](https://github.com/FelixKratz/JankyBorders) (active-window border in the theme peach color)
