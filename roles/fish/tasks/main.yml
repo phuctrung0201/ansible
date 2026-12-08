@@ -64,3 +64,10 @@
     src: conf.d/10-theme.fish.j2
     dest: "{{ fish_config_dir }}/conf.d/10-theme.fish"
     backup: yes
+
+- name: Hide the macOS "Last login" banner in new terminals
+  file:
+    path: "~/.hushlogin"
+    state: touch
+    modification_time: preserve
+    access_time: preserve
