@@ -1,34 +1,21 @@
-# Ansible — Catppuccin Mocha (from share.yml).
+# Ansible — Aura (from share.yml).
 
 # Font
 font_family FiraCode Nerd Font Mono
 font_size 16.0
 
-# Colors — official Catppuccin Mocha mapping (background dropped to Crust)
-foreground {{ theme.text }}
-background {{ theme.crust }}
-selection_foreground {{ theme.text }}
-selection_background {{ theme.surface2 }}
-cursor {{ theme.rosewater }}
-cursor_text_color {{ theme.base }}
+# Colors — Aura (same values as Ghostty's built-in theme, from share.yml)
+foreground {{ terminal.foreground }}
+background {{ terminal.background }}
+selection_foreground {{ terminal.selection_foreground }}
+selection_background {{ terminal.selection_background }}
+cursor {{ terminal.cursor }}
+cursor_text_color {{ terminal.cursor_text }}
 
 # ANSI palette
-color0 {{ theme.surface1 }}
-color1 {{ theme.red }}
-color2 {{ theme.green }}
-color3 {{ theme.yellow }}
-color4 {{ theme.blue }}
-color5 {{ theme.pink }}
-color6 {{ theme.teal }}
-color7 {{ theme.subtext1 }}
-color8 {{ theme.surface2 }}
-color9 {{ theme.red }}
-color10 {{ theme.green }}
-color11 {{ theme.yellow }}
-color12 {{ theme.blue }}
-color13 {{ theme.pink }}
-color14 {{ theme.teal }}
-color15 {{ theme.subtext0 }}
+{% for c in terminal.ansi %}
+color{{ loop.index0 }} {{ c }}
+{% endfor %}
 
 # Window and cursor
 cursor_shape beam

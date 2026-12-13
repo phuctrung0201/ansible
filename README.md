@@ -4,11 +4,12 @@ Personal **macOS** machine setup for:
 
 - [Fish](https://fishshell.com/) (default login shell — [Carapace](https://carapace.sh/) completions, [zoxide](https://github.com/ajeetdsouza/zoxide), vi mode, mise integration)
 - [mise](https://mise.jdx.dev/)
-- [Neovim](https://neovim.io/) with [LazyVim](https://www.lazyvim.org/) (Catppuccin Mocha, neo-tree float, language extras)
-- [Obsidian](https://obsidian.md/) (default theme with a managed Catppuccin Mocha CSS override)
+- [Neovim](https://neovim.io/) with [LazyVim](https://www.lazyvim.org/) (Aura, neo-tree float, language extras)
+- [Obsidian](https://obsidian.md/) (default theme with a managed Aura CSS override)
 - [Rift](https://github.com/acsandmann/rift) (tiling WM, configured with the niri-style scrolling layout)
-- [JankyBorders](https://github.com/FelixKratz/JankyBorders) (active-window border in the theme peach color)
-- [Kitty](https://sw.kovidgoyal.net/kitty/) (terminal emulator with Catppuccin Mocha and Fish integration)
+- [JankyBorders](https://github.com/FelixKratz/JankyBorders) (active-window border in the theme accent (Aura purple) color)
+- [Kitty](https://sw.kovidgoyal.net/kitty/) (terminal emulator with Aura and Fish integration)
+- [Ghostty](https://ghostty.org/) (terminal emulator with the same theme and kitty-style keymap, plus the quick terminal)
 - [LastPass CLI](https://github.com/lastpass/lastpass-cli) (`flpass` fuzzy picker via [fzf](https://github.com/junegunn/fzf))
 
 Fish config is deployed to `~/.config/fish/`.
@@ -39,7 +40,7 @@ Run a specific role:
 ansible-playbook main.yml --tags fish
 ```
 
-The Obsidian role installs the app, deploys the Catppuccin Mocha snippet to
+The Obsidian role installs the app, deploys the Aura snippet to
 `~/wiki/.obsidian/snippets/`, and installs a local plugin that keeps the native
 macOS traffic-light buttons hidden without revealing them on hover. Run it
 independently with:
@@ -48,7 +49,7 @@ independently with:
 ansible-playbook main.yml --tags obsidian
 ```
 
-Kitty uses Option as Alt and shares the same Catppuccin palette as Neovim/Fish.
+Kitty uses Option as Alt and shares the same Aura palette as Neovim/Fish.
 Rift (scrolling layout) provides:
 
 - Option+H/J/K/L to focus windows and Option+Shift+H/J/K/L to move them
@@ -59,9 +60,12 @@ Rift (scrolling layout) provides:
 - Option+[/Option+] to cycle column width presets backward/forward
 - Option+Shift+[/Option+Shift+] to shrink/grow window height
 - Option+R to reload config and Option+Q to save layout and quit Rift
-- Option+Space to open the Kitty quick access terminal
 
-Run either migrated role independently with `--tags kitty` or
+Ghostty provides the quick terminal: Option+Space toggles a centered floating
+panel (global keybind, needs Accessibility permission for Ghostty) and
+Option+Shift+Enter writes the current screen to a temp file and copies its path.
+
+Run any of these roles independently with `--tags kitty`, `--tags ghostty` or
 `--tags rift`.
 
 # Default login shell

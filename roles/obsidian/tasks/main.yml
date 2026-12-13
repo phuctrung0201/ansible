@@ -16,9 +16,17 @@
     state: directory
     mode: "0755"
 
-- name: Deploy Catppuccin Mocha CSS snippet
+- name: Remove old theme CSS snippets
+  ansible.builtin.file:
+    path: "{{ obsidian_vault_path }}/.obsidian/snippets/{{ item }}.css"
+    state: absent
+  loop:
+    - catppuccin-mocha
+    - darcula
+
+- name: Deploy Aura CSS snippet
   ansible.builtin.copy:
-    src: catppuccin-mocha.css
+    src: aura.css
     dest: "{{ obsidian_vault_path }}/.obsidian/snippets/{{ obsidian_snippet_name }}.css"
     mode: "0644"
     backup: true
@@ -48,14 +56,14 @@
     obsidian_enabled_css_snippets: >-
       {{
         (
-          (obsidian_appearance.enabledCssSnippets | default([]))
+          (obsidian_appearance.enabledCssSnippets | default([]) | difference(['catppuccin-mocha', 'darcula']) | list)
           + [obsidian_snippet_name]
         )
         | unique
         | list
       }}
 
-- name: Enable Catppuccin Mocha CSS snippet
+- name: Enable Aura CSS snippet
   ansible.builtin.copy:
     content: |
       {{
@@ -64,7 +72,7 @@
             {
               'theme': 'obsidian',
               'cssTheme': '',
-              'accentColor': theme.peach,
+              'accentColor': theme.accent,
               'enabledCssSnippets': obsidian_enabled_css_snippets
             },
             recursive=true

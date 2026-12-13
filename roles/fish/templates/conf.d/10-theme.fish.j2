@@ -1,26 +1,26 @@
-# Catppuccin Mocha colors — managed by Ansible (values from share.yml).
-# Syntax-highlight roles follow the official catppuccin/fish "Mocha" theme.
+# Aura colors — managed by Ansible (values from share.yml).
+# Keywords/operators orange, commands purple, strings green, comments grey.
 
 set -g fish_color_normal "{{ theme.text }}"
-set -g fish_color_command "{{ theme.blue }}"
-set -g fish_color_keyword "{{ theme.pink }}"
+set -g fish_color_command "{{ theme.mauve }}"
+set -g fish_color_keyword "{{ theme.peach }}"
 set -g fish_color_quote "{{ theme.green }}"
-set -g fish_color_redirection "{{ theme.pink }}"
+set -g fish_color_redirection "{{ theme.peach }}"
 set -g fish_color_end "{{ theme.peach }}"
 set -g fish_color_error "{{ theme.red }}"
-set -g fish_color_param "{{ theme.flamingo }}"
+set -g fish_color_param "{{ theme.text }}"
 set -g fish_color_comment "{{ theme.overlay0 }}"
 set -g fish_color_gray "{{ theme.overlay0 }}"
 set -g fish_color_selection --background="{{ theme.surface1 }}"
 set -g fish_color_search_match --background="{{ theme.surface1 }}"
 set -g fish_color_option "{{ theme.green }}"
-set -g fish_color_operator "{{ theme.pink }}"
-set -g fish_color_escape "{{ theme.maroon }}"
+set -g fish_color_operator "{{ theme.peach }}"
+set -g fish_color_escape "{{ theme.teal }}"
 set -g fish_color_autosuggestion "{{ theme.overlay0 }}"
 set -g fish_color_cancel "{{ theme.red }}"
 set -g fish_color_valid_path
 set -g fish_pager_color_progress "{{ theme.overlay0 }}"
-set -g fish_pager_color_prefix "{{ theme.pink }}" --bold
+set -g fish_pager_color_prefix "{{ theme.peach }}" --bold
 set -g fish_pager_color_completion "{{ theme.text }}"
 set -g fish_pager_color_description "{{ theme.overlay0 }}"
 set -g fish_pager_color_selected_background --background="{{ theme.surface1 }}"

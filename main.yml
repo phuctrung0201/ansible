@@ -17,5 +17,7 @@
       tags: ['rift']
     - role: kitty
       tags: ['kitty']
+    - role: ghostty
+      tags: ['ghostty']
     - role: search-browser
       tags: ['search-browser']
