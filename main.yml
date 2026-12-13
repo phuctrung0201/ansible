@@ -15,8 +15,6 @@
       tags: ['dotnet']
     - role: rift
       tags: ['rift']
-    - role: kitty
-      tags: ['kitty']
     - role: ghostty
       tags: ['ghostty']
     - role: search-browser

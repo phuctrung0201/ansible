@@ -24,14 +24,13 @@ confirm-close-surface = false
 # Keep shell integration automatic (fish is the default login shell)
 shell-integration = detect
 
-# Keymap — kitty's opt+shift+enter equivalent: write the current screen contents
+# Keymap — opt+shift+enter: write the current screen contents
 # to a temp file and copy its path to the clipboard. Open it yourself, e.g.
 # `nvim <Cmd+V>`.
 keybind = opt+shift+enter=write_screen_file:copy
 
-# Quick terminal — centered floating panel (replaces kitty's quick access
-# terminal). `global:` works from any app but needs the Accessibility
-# permission for Ghostty in System Settings > Privacy & Security.
+# Quick terminal — centered floating panel. `global:` works from any app but needs
+# the Accessibility permission for Ghostty in System Settings > Privacy & Security.
 keybind = global:alt+space=toggle_quick_terminal
 quick-terminal-position = center
 quick-terminal-size = 80%,70%

@@ -8,8 +8,7 @@ Personal **macOS** machine setup for:
 - [Obsidian](https://obsidian.md/) (default theme with a managed Aura CSS override)
 - [Rift](https://github.com/acsandmann/rift) (tiling WM, configured with the niri-style scrolling layout)
 - [JankyBorders](https://github.com/FelixKratz/JankyBorders) (active-window border in the theme accent (Aura purple) color)
-- [Kitty](https://sw.kovidgoyal.net/kitty/) (terminal emulator with Aura and Fish integration)
-- [Ghostty](https://ghostty.org/) (terminal emulator with the same theme and kitty-style keymap, plus the quick terminal)
+- [Ghostty](https://ghostty.org/) (terminal emulator with Aura and Fish integration, plus the quick terminal)
 - [LastPass CLI](https://github.com/lastpass/lastpass-cli) (`flpass` fuzzy picker via [fzf](https://github.com/junegunn/fzf))
 
 Fish config is deployed to `~/.config/fish/`.
@@ -49,7 +48,7 @@ independently with:
 ansible-playbook main.yml --tags obsidian
 ```
 
-Kitty uses Option as Alt and shares the same Aura palette as Neovim/Fish.
+Ghostty uses Option as Alt and shares the same Aura palette as Neovim/Fish.
 Rift (scrolling layout) provides:
 
 - Option+H/J/K/L to focus windows and Option+Shift+H/J/K/L to move them
@@ -65,7 +64,7 @@ Ghostty provides the quick terminal: Option+Space toggles a centered floating
 panel (global keybind, needs Accessibility permission for Ghostty) and
 Option+Shift+Enter writes the current screen to a temp file and copies its path.
 
-Run any of these roles independently with `--tags kitty`, `--tags ghostty` or
+Run any of these roles independently with `--tags ghostty` or
 `--tags rift`.
 
 # Default login shell

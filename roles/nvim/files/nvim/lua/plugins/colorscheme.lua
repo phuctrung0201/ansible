@@ -11,7 +11,7 @@ return {
 
       -- Aura leaves several UI groups undefined, so nvim's default greys (#4f5258 etc.)
       -- show through. Override them with Aura colors, and let the terminal background
-      -- (kitty/ghostty #15141b) show through on the main groups so nvim matches it.
+      -- (ghostty #15141b) show through on the main groups so nvim matches it.
       vim.api.nvim_create_autocmd("ColorScheme", {
         pattern = "aura*",
         callback = function()

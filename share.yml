@@ -3,7 +3,7 @@
 # editor/UI colors and Ghostty's built-in "Aura" terminal theme for the terminal block.
 #
 # The slot names below (rosewater … crust) are kept from the original palette so every
-# consumer (kitty, fish, lazygit, JankyBorders, Obsidian) keeps referencing the same
+# consumer (fish, lazygit, JankyBorders, Obsidian) keeps referencing the same
 # keys. Treat them as ROLES, not hues. Aura only defines ~10 colors, so slots marked
 # "derived" are tints/shades of Aura colors chosen to fill the gaps.
 #   accent = active border / Obsidian accent / lazygit highlight
@@ -43,8 +43,8 @@ theme:
   mantle:    "#1b1a23"   # derived
   crust:     "#15141b"   # Aura background
 
-# Terminal colors — exactly Ghostty's built-in "Aura" theme, so kitty and Ghostty render
-# identically.
+# Terminal colors — exactly Ghostty's built-in "Aura" theme, so the terminal renders
+# with the same colors.
 terminal:
   background:           "#15141b"
   foreground:           "#edecee"
