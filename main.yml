@@ -15,7 +15,7 @@
       tags: ['rift']
     - role: borders
       tags: ['borders']
-    - role: ghostty
-      tags: ['ghostty']
+    - role: rex
+      tags: ['rex']
     - role: search-browser
       tags: ['search-browser']
