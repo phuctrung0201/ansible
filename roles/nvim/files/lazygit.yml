@@ -1,0 +1,31 @@
+# Aura theme — managed by Ansible.
+gui:
+  nerdFontsVersion: "3"
+  theme:
+    activeBorderColor:
+      - "#a277ff"
+      - bold
+    inactiveBorderColor:
+      - "#b0afb4"
+    searchingActiveBorderColor:
+      - "#ffe29a"
+    optionsTextColor:
+      - "#82e2ff"
+    selectedLineBgColor:
+      - "#2a283a"
+    inactiveViewSelectedLineBgColor:
+      - "#6d6d6d"
+    cherryPickedCommitFgColor:
+      - "#82e2ff"
+    cherryPickedCommitBgColor:
+      - "#3d375e"
+    markedBaseCommitFgColor:
+      - "#82e2ff"
+    markedBaseCommitBgColor:
+      - "#ffe29a"
+    unstagedChangesColor:
+      - "#ff6767"
+    defaultFgColor:
+      - "#edecee"
+  authorColors:
+    "*": "#b9a0ff"

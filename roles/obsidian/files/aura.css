@@ -2,7 +2,7 @@
 body.theme-dark {
   color-scheme: dark;
 
-  /* Aura — complete palette from share.yml. */
+  /* Aura — complete palette. */
   --ctp-rosewater: 243, 217, 255;
   --ctp-flamingo: 214, 168, 255;
   --ctp-pink: 246, 148, 255;

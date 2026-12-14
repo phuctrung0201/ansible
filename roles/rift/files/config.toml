@@ -1,4 +1,4 @@
-# Rift settings — managed by Ansible (roles/rift/templates/config.toml.j2).
+# Rift settings — managed by Ansible (roles/rift/files/config.toml).
 
 [settings]
 default_disable = false

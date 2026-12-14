@@ -1,7 +1,5 @@
 - name: Setup my local development environment
   hosts: localhost
-  vars_files:
-    - share.yml
   roles:
     - role: common
       tags: ['common']
@@ -15,6 +13,8 @@
       tags: ['dotnet']
     - role: rift
       tags: ['rift']
+    - role: borders
+      tags: ['borders']
     - role: ghostty
       tags: ['ghostty']
     - role: search-browser

@@ -1,6 +1,6 @@
 - name: Install fish and plugins
   homebrew:
-    name: "{{ fish_brew_packages }}"
+    name: [fish, carapace, zoxide, bat, eza, fzf, lastpass-cli, mise]
     state: present
 
 - name: Add zmx Homebrew tap
@@ -11,11 +11,6 @@
 - name: Install zmx
   community.general.homebrew:
     name: neurosnap/tap/zmx
-    state: present
-
-- name: Install mise
-  homebrew:
-    name: mise
     state: present
 
 - name: Ensure mise config directory exists
@@ -30,7 +25,7 @@
     backup: yes
 
 - name: Ensure global tools installed
-  shell: "{{ homebrew_prefix }}/bin/mise install"
+  shell: "/opt/homebrew/bin/mise install"
   changed_when: false
 
 - name: Ensure fish config directories exist
@@ -38,31 +33,13 @@
     path: "{{ item }}"
     state: directory
   loop:
-    - "{{ fish_config_dir }}"
-    - "{{ fish_config_dir }}/conf.d"
+    - "~/.config/fish/conf.d"
     - "~/.config/carapace/bin"
 
-- name: Deploy static fish modules
+- name: Deploy fish modules
   copy:
-    src: "conf.d/{{ item }}"
-    dest: "{{ fish_config_dir }}/conf.d/{{ item }}"
-    backup: yes
-  loop:
-    - 00-fish.fish
-    - 20-prompt.fish
-    - 30-clipboard.fish
-    - 40-eza.fish
-    - 50-lastpass.fish
-    - 60-carapace.fish
-    - 70-zoxide.fish
-    - 71-zoxide-completions.fish
-    - 80-mise.fish
-    - 90-zmx.fish
-
-- name: Deploy themed fish module
-  template:
-    src: conf.d/10-theme.fish.j2
-    dest: "{{ fish_config_dir }}/conf.d/10-theme.fish"
+    src: conf.d/
+    dest: "~/.config/fish/conf.d/"
     backup: yes
 
 - name: Hide the macOS "Last login" banner in new terminals

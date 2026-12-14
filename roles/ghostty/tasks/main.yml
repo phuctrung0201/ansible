@@ -23,7 +23,7 @@
     state: directory
 
 - name: Deploy ghostty config
-  template:
-    src: config.j2
+  copy:
+    src: config
     dest: "~/.config/ghostty/config"
     backup: true

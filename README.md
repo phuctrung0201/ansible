@@ -51,21 +51,20 @@ ansible-playbook main.yml --tags obsidian
 Ghostty uses Option as Alt and shares the same Aura palette as Neovim/Fish.
 Rift (scrolling layout) provides:
 
-- Option+H/J/K/L to focus windows and Option+Shift+H/J/K/L to move them
+- Option+H/J/K/L to focus windows
+- Option+Shift+H/L to consume or expel the window left/right, Option+Shift+K/J to move it up/down
 - Option+Tab/Option+Shift+Tab to focus the next/previous window
-- Option+Semicolon to consume or expel the window to the right and Option+Shift+Semicolon to the left
-- Option+Quote to show Rift's mission control for the current workspace and Option+Shift+Quote for all
-- Option+Backslash to toggle full width (within gaps) and Option+Shift+Backslash to toggle floating
-- Option+[/Option+] to cycle column width presets backward/forward
-- Option+Shift+[/Option+Shift+] to shrink/grow window height
+- Option+Semicolon/Option+Shift+Semicolon to cycle column width presets forward/backward
+- Option+Quote/Option+Shift+Quote to grow/shrink window height
+- Option+Backquote to show Rift's mission control and Option+Shift+Backquote to toggle floating
 - Option+R to reload config and Option+Q to save layout and quit Rift
 
 Ghostty provides the quick terminal: Option+Space toggles a centered floating
 panel (global keybind, needs Accessibility permission for Ghostty) and
 Option+Shift+Enter writes the current screen to a temp file and copies its path.
 
-Run any of these roles independently with `--tags ghostty` or
-`--tags rift`.
+Run any of these roles independently with `--tags ghostty`,
+`--tags rift` or `--tags borders`.
 
 # Default login shell
 

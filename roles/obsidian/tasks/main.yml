@@ -16,14 +16,6 @@
     state: directory
     mode: "0755"
 
-- name: Remove old theme CSS snippets
-  ansible.builtin.file:
-    path: "{{ obsidian_vault_path }}/.obsidian/snippets/{{ item }}.css"
-    state: absent
-  loop:
-    - catppuccin-mocha
-    - darcula
-
 - name: Deploy Aura CSS snippet
   ansible.builtin.copy:
     src: aura.css
@@ -56,7 +48,7 @@
     obsidian_enabled_css_snippets: >-
       {{
         (
-          (obsidian_appearance.enabledCssSnippets | default([]) | difference(['catppuccin-mocha', 'darcula']) | list)
+          (obsidian_appearance.enabledCssSnippets | default([]))
           + [obsidian_snippet_name]
         )
         | unique
@@ -72,7 +64,7 @@
             {
               'theme': 'obsidian',
               'cssTheme': '',
-              'accentColor': theme.accent,
+              'accentColor': '#a277ff',
               'enabledCssSnippets': obsidian_enabled_css_snippets
             },
             recursive=true
@@ -97,11 +89,6 @@
   loop:
     - main.js
     - manifest.json
-
-- name: Remove hover-reveal traffic lights plugin
-  ansible.builtin.file:
-    path: "{{ obsidian_vault_path }}/.obsidian/plugins/hide-traffic-lights"
-    state: absent
 
 - name: Check for enabled Obsidian community plugins
   ansible.builtin.stat:
@@ -130,7 +117,6 @@
         (
           (
             obsidian_community_plugins
-            | reject('equalto', 'hide-traffic-lights')
             | reject('equalto', obsidian_traffic_lights_plugin)
             | list
           )
