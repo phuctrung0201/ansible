@@ -23,6 +23,10 @@ confirm-close-surface = false
 
 # Keep shell integration automatic (fish is the default login shell)
 shell-integration = detect
+# Wrap `ssh` so remote hosts without the xterm-ghostty terminfo don't break
+# (`clear`, htop, etc.): ssh-terminfo installs it on the remote via tic on first
+# connect; ssh-env falls back to TERM=xterm-256color when that isn't possible.
+shell-integration-features = ssh-terminfo,ssh-env
 
 # Keymap — opt+shift+enter: write the current screen contents
 # to a temp file and copy its path to the clipboard. Open it yourself, e.g.
