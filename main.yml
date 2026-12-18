@@ -11,10 +11,8 @@
       tags: ['obsidian']
     - role: dotnet
       tags: ['dotnet']
-    - role: rift
-      tags: ['rift']
-    - role: borders
-      tags: ['borders']
+    - role: paneru
+      tags: ['paneru']
     - role: rex
       tags: ['rex']
     - role: search-browser

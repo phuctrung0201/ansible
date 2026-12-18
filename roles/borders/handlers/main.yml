@@ -1,3 +1,0 @@
-- name: Restart borders
-  command: /opt/homebrew/bin/brew services restart borders
-  changed_when: false

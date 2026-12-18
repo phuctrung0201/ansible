@@ -6,8 +6,7 @@ Personal **macOS** machine setup for:
 - [mise](https://mise.jdx.dev/)
 - [Neovim](https://neovim.io/) with [LazyVim](https://www.lazyvim.org/) (Aura, neo-tree float, language extras)
 - [Obsidian](https://obsidian.md/) (default theme with a managed Aura CSS override)
-- [Rift](https://github.com/acsandmann/rift) (tiling WM, configured with the niri-style scrolling layout)
-- [JankyBorders](https://github.com/FelixKratz/JankyBorders) (active-window border in the theme accent (Aura purple) color)
+- [Paneru](https://github.com/karinushka/paneru) (sliding tiling WM, niri-style scrolling layout)
 - [Rex](https://www.superlogical.com/rex) (libghostty-based terminal with persistent sessions; installed with the Aura theme palette, configured in-app)
 - [LastPass CLI](https://github.com/lastpass/lastpass-cli) (`flpass` fuzzy picker via [fzf](https://github.com/junegunn/fzf))
 
@@ -48,22 +47,24 @@ independently with:
 ansible-playbook main.yml --tags obsidian
 ```
 
-Rift (scrolling layout) provides:
+Paneru (scrolling layout) provides:
 
 - Option+H/J/K/L to focus windows
-- Option+Shift+H/L to consume or expel the window left/right, Option+Shift+K/J to move it up/down
-- Option+Tab/Option+Shift+Tab to focus the next/previous window
+- Option+Shift+H/J/K/L to swap the window left/down/up/right
+- Option+Tab/Option+Shift+Tab to stack the window onto its left neighbour / unstack it
 - Option+Semicolon/Option+Shift+Semicolon to cycle column width presets forward/backward
-- Option+Quote/Option+Shift+Quote to grow/shrink window height
-- Option+Backquote to show Rift's mission control and Option+Shift+Backquote to toggle floating
-- Option+R to reload config and Option+Q to save layout and quit Rift
+- Option+Quote to balance all column widths to the focused window, Option+Shift+Quote to equalize window heights in a stack
+- Option+Backquote to show Paneru's overview and Option+Shift+Backquote to toggle floating
+- Option+Q to quit Paneru (config reloads automatically on save)
+
+Paneru draws the active-window border itself (Aura purple), replacing JankyBorders.
 
 Rex is installed from the `rex-app` cask. Its theme, cursor, padding, Option-as-Alt and
 quick terminal are set in Rex > Settings. The Aura palette ships in `roles/rex/files/aura` and is
 deployed to `~/.config/rex/themes/aura` for Rex's Import Theme.
 
-Run any of these roles independently with `--tags rex`,
-`--tags rift` or `--tags borders`.
+Run any of these roles independently with `--tags rex` or
+`--tags paneru`.
 
 # Default login shell
 
