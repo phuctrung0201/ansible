@@ -8,10 +8,16 @@
     path: "~/.config/paneru"
     state: directory
 
+# init.lua replaces paneru.toml entirely, so drop any leftover TOML.
+- name: Remove old Paneru TOML config
+  file:
+    path: "~/.config/paneru/paneru.toml"
+    state: absent
+
 - name: Deploy Paneru config
   copy:
-    src: paneru.toml
-    dest: "~/.config/paneru/paneru.toml"
+    src: init.lua
+    dest: "~/.config/paneru/init.lua"
   notify: Restart paneru
 
 - name: Install Paneru launch agent

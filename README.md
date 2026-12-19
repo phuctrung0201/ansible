@@ -51,10 +51,10 @@ Paneru (scrolling layout) provides:
 
 - Option+H/J/K/L to focus windows
 - Option+Shift+H/J/K/L to swap the window left/down/up/right
-- Option+Tab/Option+Shift+Tab to stack the window onto its left neighbour / unstack it
+- Option+Backquote/Option+Shift+Backquote to stack the window onto its left neighbour / unstack it
 - Option+Semicolon/Option+Shift+Semicolon to cycle column width presets forward/backward
 - Option+Quote to balance all column widths to the focused window, Option+Shift+Quote to equalize window heights in a stack
-- Option+Backquote to show Paneru's overview and Option+Shift+Backquote to toggle floating
+- Option+Tab to show Paneru's overview and Option+Shift+Tab to toggle floating
 - Option+Q to quit Paneru (config reloads automatically on save)
 
 Paneru draws the active-window border itself (Aura purple), replacing JankyBorders.
