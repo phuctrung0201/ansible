@@ -3,16 +3,6 @@
     name: [fish, carapace, zoxide, bat, eza, fzf, lastpass-cli, mise]
     state: present
 
-- name: Add zmx Homebrew tap
-  community.general.homebrew_tap:
-    name: neurosnap/tap
-    state: present
-
-- name: Install zmx
-  community.general.homebrew:
-    name: neurosnap/tap/zmx
-    state: present
-
 - name: Ensure mise config directory exists
   file:
     path: "~/.config/mise"

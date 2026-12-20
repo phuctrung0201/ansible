@@ -28,7 +28,6 @@ set -g fish_pager_color_selected_background --background="#3d375e"
 # Prompt colors (referenced by 20-prompt.fish)
 set -g fish_color_cwd "#82e2ff"
 set -g fish_color_vcs "#a277ff"
-set -g fish_color_zmx "#54c59f"
 
 # vi-mode indicator colors (referenced by 20-prompt.fish)
 # normal=blue, insert=green, replace=peach, visual=mauve.

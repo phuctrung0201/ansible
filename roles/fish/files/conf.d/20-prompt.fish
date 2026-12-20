@@ -1,4 +1,4 @@
-# Two-line prompt: [mode] cwd + zmx + git, then vi indicator — managed by Ansible.
+# Two-line prompt: [mode] cwd + git, then vi indicator — managed by Ansible.
 # Colors come from 10-theme.fish.
 
 # Keep last 4 path segments full (D=2 collapses Documents/integration to D/i).
@@ -47,15 +47,10 @@ function __fish_prompt_mode --description 'vi-mode indicator: a colored icon'
     set_color normal
 end
 
-function fish_prompt --description 'Two-line prompt: [mode] cwd + zmx + git, then arrow'
+function fish_prompt --description 'Two-line prompt: [mode] cwd + git, then arrow'
     set_color $fish_color_cwd
     echo -n (prompt_pwd)
     echo -n ' '(__fish_prompt_mode)
-    if set -q ZMX_SESSION
-        set_color $fish_color_zmx
-        printf ' %s %s' \uf1e6 $ZMX_SESSION
-        set_color normal
-    end
     set_color $fish_color_vcs
     echo -n (__fish_prompt_git)
     set_color normal
