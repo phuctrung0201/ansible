@@ -15,5 +15,5 @@
       tags: ['paneru']
     - role: rex
       tags: ['rex']
-    - role: search-browser
-      tags: ['search-browser']
+    - role: ardia
+      tags: ['ardia']

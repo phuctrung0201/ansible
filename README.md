@@ -8,6 +8,7 @@ Personal **macOS** machine setup for:
 - [Obsidian](https://obsidian.md/) (default theme with a managed Aura CSS override)
 - [Paneru](https://github.com/karinushka/paneru) (sliding tiling WM, niri-style scrolling layout)
 - [Rex](https://www.superlogical.com/rex) (libghostty-based terminal with persistent sessions; installed with the Aura theme palette, configured in-app)
+- [Ardia](https://ardia.dev/) (Chromium-based browser with a vertical tab sidebar)
 - [LastPass CLI](https://github.com/lastpass/lastpass-cli) (`flpass` fuzzy picker via [fzf](https://github.com/junegunn/fzf))
 
 Fish config is deployed to `~/.config/fish/`.

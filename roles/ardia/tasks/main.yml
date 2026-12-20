@@ -1,0 +1,7 @@
+# `adopt` lets Homebrew take over an existing /Applications/Ardia.app instead of
+# failing on it.
+- name: Install Ardia
+  community.general.homebrew:
+    name: ardia
+    state: present
+    install_options: cask,adopt
