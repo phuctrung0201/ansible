@@ -36,11 +36,11 @@ paneru.setup({
 		["window resize"] = "alt - semicolon",
 		["window shrink"] = "alt + shift - semicolon",
 
-		["window balance"] = "alt - quote",
-		["window equalize"] = "alt + shift - quote",
+		["window balance"] = "alt - grave",
+		["window equalize"] = "alt + shift - grave",
 
-		["window stack"] = "alt - grave",
-		["window unstack"] = "alt + shift - grave",
+		["window stack"] = "alt - quote",
+		["window unstack"] = "alt + shift - quote",
 
 		["overview"] = "alt - tab",
 		["window manage"] = "alt + shift - tab",
