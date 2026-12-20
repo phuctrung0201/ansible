@@ -41,8 +41,11 @@ ansible-playbook main.yml --tags fish
 
 The Obsidian role installs the app, deploys the Aura snippet to
 `~/wiki/.obsidian/snippets/`, and installs a local plugin that keeps the native
-macOS traffic-light buttons hidden without revealing them on hover. Run it
-independently with:
+macOS traffic-light buttons hidden without revealing them on hover. It also
+installs the Mermaid Next plugin (pinned release) plus a small local plugin that
+re-tags plain ```mermaid blocks so they render with Mermaid Next in reading view
+(Obsidian 1.15 ignores the plugin's own replace toggle; Live Preview still uses the
+built-in renderer). Run it independently with:
 
 ```sh
 ansible-playbook main.yml --tags obsidian

@@ -23,24 +23,24 @@ paneru.setup({
 	},
 
 	bindings = {
-		["window focus west"] = "alt - leftarrow",
-		["window focus east"] = "alt - rightarrow",
-		["window focus north"] = "alt - uparrow",
-		["window focus south"] = "alt - downarrow",
+		["window focus west"] = "alt - a",
+		["window focus east"] = "alt - d",
+		["window focus north"] = "alt - w",
+		["window focus south"] = "alt - s",
 
-		["window swap west"] = "alt + shift - leftarrow",
-		["window swap east"] = "alt + shift - rightarrow",
-		["window swap north"] = "alt + shift - uparrow",
-		["window swap south"] = "alt + shift - downarrow",
+		["window swap west"] = "alt + shift - a",
+		["window swap east"] = "alt + shift - d",
+		["window swap north"] = "alt + shift - w",
+		["window swap south"] = "alt + shift - s",
 
-		["window resize"] = "alt - period",
-		["window shrink"] = "alt - comma",
+		["window resize"] = "alt - rightbracket",
+		["window shrink"] = "alt - leftbracket",
 
-		["window balance"] = "alt - slash",
-		["window equalize"] = "alt + shift - slash",
+		["window balance"] = "alt - backslash",
+		["window equalize"] = "alt + shift - backslash",
 
-		["window stack"] = "alt + shift - comma",
-		["window unstack"] = "alt + shift - period",
+		["window stack"] = "alt + shift - leftbracket",
+		["window unstack"] = "alt + shift - rightbracket",
 
 		["overview"] = "alt - tab",
 		["window manage"] = "alt + shift - tab",

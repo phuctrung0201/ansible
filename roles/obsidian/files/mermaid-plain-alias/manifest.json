@@ -1,0 +1,9 @@
+{
+  "id": "mermaid-plain-alias",
+  "name": "Mermaid Plain Alias",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "Renders plain mermaid code blocks with the Mermaid Next plugin instead of Obsidian's built-in renderer.",
+  "author": "Local",
+  "isDesktopOnly": false
+}

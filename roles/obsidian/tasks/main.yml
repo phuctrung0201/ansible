@@ -110,20 +110,73 @@
         else []
       }}
 
-- name: Enable always-hidden traffic lights plugin
+- name: Ensure Mermaid Next plugin directory exists
+  ansible.builtin.file:
+    path: "{{ obsidian_vault_path }}/.obsidian/plugins/{{ obsidian_mermaid_next_plugin }}"
+    state: directory
+    mode: "0755"
+
+- name: Download Mermaid Next plugin release files
+  ansible.builtin.get_url:
+    url: "https://github.com/dacrystal/obsidian-mermaid-next-plugin/releases/download/{{ obsidian_mermaid_next_version }}/{{ item }}"
+    dest: "{{ obsidian_vault_path }}/.obsidian/plugins/{{ obsidian_mermaid_next_plugin }}/{{ item }}"
+    mode: "0644"
+    force: true
+  loop:
+    - main.js
+    - manifest.json
+    - styles.css
+
+- name: Seed Mermaid Next settings without overwriting existing ones
+  ansible.builtin.copy:
+    content: |
+      {{
+        {
+          'version': 'latest',
+          'source': 'cdn',
+          'useObsidianTheme': true,
+          'useElk': false,
+          'useHandDrawn': false,
+          'replaceObsidianMermaid': false
+        } | to_nice_json
+      }}
+    dest: "{{ obsidian_vault_path }}/.obsidian/plugins/{{ obsidian_mermaid_next_plugin }}/data.json"
+    mode: "0644"
+    force: false
+
+- name: Ensure Mermaid plain alias plugin directory exists
+  ansible.builtin.file:
+    path: "{{ obsidian_vault_path }}/.obsidian/plugins/{{ obsidian_mermaid_alias_plugin }}"
+    state: directory
+    mode: "0755"
+
+- name: Deploy Mermaid plain alias plugin
+  ansible.builtin.copy:
+    src: "mermaid-plain-alias/{{ item }}"
+    dest: "{{ obsidian_vault_path }}/.obsidian/plugins/{{ obsidian_mermaid_alias_plugin }}/{{ item }}"
+    mode: "0644"
+  loop:
+    - main.js
+    - manifest.json
+
+- name: Enable managed Obsidian community plugins
   ansible.builtin.copy:
     content: |
       {{
         (
           (
             obsidian_community_plugins
-            | reject('equalto', obsidian_traffic_lights_plugin)
-            | list
+            | difference(obsidian_managed_plugins)
           )
-          + [obsidian_traffic_lights_plugin]
+          + obsidian_managed_plugins
         )
         | to_nice_json
       }}
     dest: "{{ obsidian_vault_path }}/.obsidian/community-plugins.json"
     mode: "0644"
     backup: true
+  vars:
+    obsidian_managed_plugins:
+      - "{{ obsidian_traffic_lights_plugin }}"
+      - "{{ obsidian_mermaid_next_plugin }}"
+      - "{{ obsidian_mermaid_alias_plugin }}"

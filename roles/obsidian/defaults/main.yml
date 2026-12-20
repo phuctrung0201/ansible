@@ -1,3 +1,6 @@
 obsidian_vault_path: "~/wiki"
 obsidian_snippet_name: aura
 obsidian_traffic_lights_plugin: hide-traffic-lights-always
+obsidian_mermaid_next_plugin: mermaid-next
+obsidian_mermaid_next_version: "1.2.0"
+obsidian_mermaid_alias_plugin: mermaid-plain-alias
