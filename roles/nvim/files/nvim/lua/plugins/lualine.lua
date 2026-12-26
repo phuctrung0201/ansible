@@ -39,8 +39,10 @@ return {
   opts = function(_, opts)
     opts.options = opts.options or {}
     opts.options.theme = theme
-    -- Turn off the right side of the status bar.
-    opts.sections.lualine_x = {}
+    -- Trim the right side of the status bar, but keep LazyVim's lualine_x entries 2-4
+    -- (noice command + mode, which show macro recording, and dap status). Dropped: the
+    -- profiler status, lazy updates and git diff counts.
+    opts.sections.lualine_x = vim.list_slice(opts.sections.lualine_x, 2, 4)
     opts.sections.lualine_y = {}
     opts.sections.lualine_z = {}
   end,
