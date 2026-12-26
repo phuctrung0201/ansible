@@ -14,6 +14,14 @@ paneru.setup({
 	-- Inner gaps: each window gets 4px per side, so 8px between neighbours.
 	windows = {
 		gaps = { title = ".*", horizontal_padding = 2, vertical_padding = 2 },
+		-- Ghostty's quick terminal is an AXFloatingWindow panel; keep it out of the strip.
+		ghostty_quick = {
+			title = ".*",
+			bundle_id = "com.mitchellh.ghostty",
+			subrole = "AXFloatingWindow",
+			floating = true,
+		},
+		riot_client = { title = ".*", bundle_id = "com.riotgames.RiotGames.RiotClient", floating = true },
 	},
 
 	decorations = {

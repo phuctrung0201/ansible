@@ -1,0 +1,21 @@
+- name: Install Ghostty
+  community.general.homebrew:
+    name: ghostty
+    state: present
+    install_options: cask,adopt
+
+- name: Ensure Ghostty config directory exists
+  file:
+    path: "~/.config/ghostty"
+    state: directory
+
+- name: Deploy Ghostty config
+  copy:
+    src: config
+    dest: "~/.config/ghostty/config"
+    backup: true
+
+- name: Remove tuios
+  file:
+    path: "~/.local/bin/tuios"
+    state: absent

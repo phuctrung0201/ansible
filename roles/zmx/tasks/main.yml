@@ -1,0 +1,23 @@
+# zmx has no Homebrew formula, so install the pinned release binary.
+- name: Ensure ~/.local/bin exists
+  file:
+    path: "~/.local/bin"
+    state: directory
+
+- name: Check installed zmx version
+  command: "~/.local/bin/zmx version"
+  register: zmx_installed
+  changed_when: false
+  failed_when: false
+
+- name: Download zmx release
+  get_url:
+    url: "https://github.com/neurosnap/zmx/releases/download/v{{ zmx_version }}/zmx-{{ zmx_version }}-macos-{{ 'aarch64' if lookup('pipe', 'uname -m') == 'arm64' else 'x86_64' }}.tar.gz"
+    dest: "/tmp/zmx-{{ zmx_version }}.tar.gz"
+    mode: "0644"
+  when: zmx_version not in (zmx_installed.stdout | default(''))
+
+# unarchive needs GNU tar, which macOS doesn't ship; the tarball holds one `zmx` binary.
+- name: Install zmx
+  command: "tar -xzf /tmp/zmx-{{ zmx_version }}.tar.gz -C ~/.local/bin zmx"
+  when: zmx_version not in (zmx_installed.stdout | default(''))

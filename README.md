@@ -7,7 +7,7 @@ Personal **macOS** machine setup for:
 - [Neovim](https://neovim.io/) with [LazyVim](https://www.lazyvim.org/) (Aura, neo-tree float, language extras)
 - [Obsidian](https://obsidian.md/) (default theme with a managed Aura CSS override)
 - [Paneru](https://github.com/karinushka/paneru) (sliding tiling WM, niri-style scrolling layout)
-- [Rex](https://www.superlogical.com/rex) (libghostty-based terminal with persistent sessions; installed with the Aura theme palette, configured in-app)
+- [Ghostty](https://ghostty.org/) (terminal; Aura theme and quick terminal) with [zmx](https://zmx.sh/) for session persistence
 - [Ardia](https://ardia.dev/) (Chromium-based browser with a vertical tab sidebar)
 - [LastPass CLI](https://github.com/lastpass/lastpass-cli) (`flpass` fuzzy picker via [fzf](https://github.com/junegunn/fzf))
 
@@ -56,12 +56,15 @@ keybindings; the config reloads automatically on save.
 
 Paneru draws the active-window border itself (Aura purple), replacing JankyBorders.
 
-Rex is installed from the `rex-app` cask. Its theme, cursor, padding, Option-as-Alt and
-quick terminal are set in Rex > Settings. The Aura palette ships in `roles/rex/files/aura` and is
-deployed to `~/.config/rex/themes/aura` for Rex's Import Theme.
+Ghostty's config lives in `roles/ghostty/files/config` and is deployed to
+`~/.config/ghostty/config`.
 
-Run any of these roles independently with `--tags rex` or
-`--tags paneru`.
+zmx (libghostty-vt-based session persistence, no panes or windows) has its own role: a
+pinned release binary in `~/.local/bin`; bump `zmx_version` in
+`roles/zmx/defaults/main.yml` to upgrade.
+
+Run any of these roles independently with `--tags ghostty`,
+`--tags zmx` or `--tags paneru`.
 
 # Default login shell
 

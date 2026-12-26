@@ -13,7 +13,9 @@
       tags: ['dotnet']
     - role: paneru
       tags: ['paneru']
-    - role: rex
-      tags: ['rex']
+    - role: zmx
+      tags: ['zmx']
+    - role: ghostty
+      tags: ['ghostty']
     - role: ardia
       tags: ['ardia']

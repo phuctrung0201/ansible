@@ -15,6 +15,11 @@ function __fish_prompt_git --description 'Git branch with icon, no brackets'
     printf ' %s %s' \uf418 $branch
 end
 
+function __fish_prompt_zmx --description 'zmx session name (set as ZMX_SESSION inside a session)'
+    set -q ZMX_SESSION; and test -n "$ZMX_SESSION"; or return
+    printf ' %s %s' \uf120 $ZMX_SESSION
+end
+
 function __fish_prompt_mode --description 'vi-mode indicator: a colored icon'
     set -l label
     set -l bg
@@ -51,6 +56,8 @@ function fish_prompt --description 'Two-line prompt: [mode] cwd + git, then arro
     set_color $fish_color_cwd
     echo -n (prompt_pwd)
     echo -n ' '(__fish_prompt_mode)
+    set_color $fish_color_cwd
+    echo -n (__fish_prompt_zmx)
     set_color $fish_color_vcs
     echo -n (__fish_prompt_git)
     set_color normal
