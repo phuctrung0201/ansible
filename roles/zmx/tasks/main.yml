@@ -21,3 +21,18 @@
 - name: Install zmx
   command: "tar -xzf /tmp/zmx-{{ zmx_version }}.tar.gz -C ~/.local/bin zmx"
   when: zmx_version not in (zmx_installed.stdout | default(''))
+
+# zmx prints its own fish completions; fish autoloads this stub, which sources
+# them on demand so they always match the installed version.
+- name: Ensure fish completions directory exists
+  file:
+    path: "~/.config/fish/completions"
+    state: directory
+
+- name: Install zmx fish completions loader
+  copy:
+    content: |
+      if command -q zmx
+          zmx completions fish | source
+      end
+    dest: "~/.config/fish/completions/zmx.fish"
