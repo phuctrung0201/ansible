@@ -11,8 +11,10 @@
       tags: ['obsidian']
     - role: dotnet
       tags: ['dotnet']
-    - role: paneru
-      tags: ['paneru']
+    - role: rift
+      tags: ['rift']
+    - role: borders
+      tags: ['borders']
     - role: zmx
       tags: ['zmx']
     - role: ghostty

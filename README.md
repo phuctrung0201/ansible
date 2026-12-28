@@ -6,7 +6,8 @@ Personal **macOS** machine setup for:
 - [mise](https://mise.jdx.dev/)
 - [Neovim](https://neovim.io/) with [LazyVim](https://www.lazyvim.org/) (Aura, neo-tree float, language extras)
 - [Obsidian](https://obsidian.md/) (default theme with a managed Aura CSS override)
-- [Paneru](https://github.com/karinushka/paneru) (sliding tiling WM, niri-style scrolling layout)
+- [Rift](https://github.com/acsandmann/rift) (tiling WM, configured with the niri-style scrolling layout)
+- [JankyBorders](https://github.com/FelixKratz/JankyBorders) (active-window border in the theme accent (Aura purple) color)
 - [Ghostty](https://ghostty.org/) (terminal; Aura theme and quick terminal) with [zmx](https://zmx.sh/) for session persistence
 - [Ardia](https://ardia.dev/) (Chromium-based browser with a vertical tab sidebar)
 - [LastPass CLI](https://github.com/lastpass/lastpass-cli) (`flpass` fuzzy picker via [fzf](https://github.com/junegunn/fzf))
@@ -51,10 +52,9 @@ built-in renderer). Run it independently with:
 ansible-playbook main.yml --tags obsidian
 ```
 
-Paneru (scrolling layout) is configured in `roles/paneru/files/init.lua`, including its
-keybindings; the config reloads automatically on save.
-
-Paneru draws the active-window border itself (Aura purple), replacing JankyBorders.
+Rift (scrolling layout) is configured in `roles/rift/files/config.toml`, including its
+keybindings. JankyBorders draws the active-window border (Aura purple) from
+`roles/borders/files/bordersrc`.
 
 Ghostty's config lives in `roles/ghostty/files/config` and is deployed to
 `~/.config/ghostty/config`.
@@ -64,7 +64,7 @@ pinned release binary in `~/.local/bin`; bump `zmx_version` in
 `roles/zmx/defaults/main.yml` to upgrade.
 
 Run any of these roles independently with `--tags ghostty`,
-`--tags zmx` or `--tags paneru`.
+`--tags zmx`, `--tags rift` or `--tags borders`.
 
 # Default login shell
 
