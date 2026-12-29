@@ -4,9 +4,9 @@
 font-family = FiraCode Nerd Font Mono
 font-size = 16
 
-# Colors — Aura (built into Ghostty; sets background, foreground,
+# Colors — GitHub Dark Default (built into Ghostty; sets background, foreground,
 # cursor, selection and the 16-color ANSI palette).
-theme = Aura
+theme = GitHub Dark Default
 
 # Window and cursor. Hidden titlebar also hides the traffic-light buttons
 # (keeps rounded corners; resize with option+click-drag or the window manager).
