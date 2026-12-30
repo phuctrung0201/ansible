@@ -1,31 +1,31 @@
-# GitHub Dark High Contrast theme — managed by Ansible.
+# GitHub Dark theme — managed by Ansible.
 gui:
   nerdFontsVersion: "3"
   theme:
     activeBorderColor:
-      - "#71b7ff"
+      - "#4493f8"
       - bold
     inactiveBorderColor:
-      - "#9ea7b3"
+      - "#3d444d"
     searchingActiveBorderColor:
-      - "#f0b72f"
+      - "#d29922"
     optionsTextColor:
-      - "#71b7ff"
+      - "#4493f8"
     selectedLineBgColor:
-      - "#204770"
+      - "#1e4273"
     inactiveViewSelectedLineBgColor:
-      - "#272b33"
+      - "#212830"
     cherryPickedCommitFgColor:
-      - "#71b7ff"
+      - "#4493f8"
     cherryPickedCommitBgColor:
-      - "#272b33"
+      - "#212830"
     markedBaseCommitFgColor:
-      - "#0a0c10"
+      - "#0d1117"
     markedBaseCommitBgColor:
-      - "#f0b72f"
+      - "#d29922"
     unstagedChangesColor:
-      - "#ff6a69"
+      - "#f85149"
     defaultFgColor:
-      - "#f0f3f6"
+      - "#f0f6fc"
   authorColors:
-    "*": "#dbb7ff"
+    "*": "#d2a8ff"

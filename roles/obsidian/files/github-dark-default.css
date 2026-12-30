@@ -2,61 +2,61 @@
 body.theme-dark {
   color-scheme: dark;
 
-  /* GitHub Dark High Contrast — complete palette. */
-  --ctp-rosewater: 255, 255, 255;
-  --ctp-flamingo: 217, 222, 227;
-  --ctp-pink: 255, 141, 199;
-  --ctp-mauve: 219, 183, 255;
-  --ctp-red: 255, 148, 146;
-  --ctp-maroon: 255, 106, 105;
-  --ctp-peach: 255, 183, 87;
-  --ctp-yellow: 240, 183, 47;
-  --ctp-green: 74, 225, 104;
-  --ctp-teal: 118, 227, 234;
-  --ctp-sky: 173, 220, 255;
-  --ctp-sapphire: 145, 203, 255;
-  --ctp-blue: 113, 183, 255;
-  --ctp-lavender: 145, 203, 255;
-  --ctp-text: 240, 243, 246;
-  --ctp-subtext1: 217, 222, 227;
-  --ctp-subtext0: 189, 196, 204;
-  --ctp-overlay2: 158, 167, 179;
-  --ctp-overlay1: 122, 130, 142;
-  --ctp-overlay0: 122, 130, 142;
-  --ctp-surface2: 82, 89, 100;
-  --ctp-surface1: 54, 61, 71;
-  --ctp-surface0: 39, 43, 51;
-  --ctp-base: 22, 27, 34;
-  --ctp-mantle: 22, 27, 34;
-  --ctp-crust: 10, 12, 16;
-  --ctp-accent: 113, 183, 255;
+  /* GitHub Dark — complete palette (@primer/primitives, dark.css). */
+  --ctp-rosewater: 240, 246, 252;
+  --ctp-flamingo: 209, 215, 224;
+  --ctp-pink: 247, 120, 186;
+  --ctp-mauve: 210, 168, 255;
+  --ctp-red: 255, 123, 114;
+  --ctp-maroon: 248, 81, 73;
+  --ctp-peach: 255, 166, 87;
+  --ctp-yellow: 210, 153, 34;
+  --ctp-green: 63, 185, 80;
+  --ctp-teal: 57, 197, 207;
+  --ctp-sky: 165, 214, 255;
+  --ctp-sapphire: 121, 192, 255;
+  --ctp-blue: 68, 147, 248;
+  --ctp-lavender: 121, 192, 255;
+  --ctp-text: 240, 246, 252;
+  --ctp-subtext1: 209, 215, 224;
+  --ctp-subtext0: 145, 152, 161;
+  --ctp-overlay2: 145, 152, 161;
+  --ctp-overlay1: 145, 152, 161;
+  --ctp-overlay0: 101, 108, 118;
+  --ctp-surface2: 101, 108, 118;
+  --ctp-surface1: 61, 68, 77;
+  --ctp-surface0: 33, 40, 48;
+  --ctp-base: 21, 27, 35;
+  --ctp-mantle: 21, 27, 35;
+  --ctp-crust: 13, 17, 23;
+  --ctp-accent: 68, 147, 248;
 
-  --hex-rosewater: #ffffff;
-  --hex-flamingo: #d9dee3;
-  --hex-pink: #ff8dc7;
-  --hex-mauve: #dbb7ff;
-  --hex-red: #ff9492;
-  --hex-maroon: #ff6a69;
-  --hex-peach: #ffb757;
-  --hex-yellow: #f0b72f;
-  --hex-green: #4ae168;
-  --hex-teal: #76e3ea;
-  --hex-sky: #addcff;
-  --hex-sapphire: #91cbff;
-  --hex-blue: #71b7ff;
-  --hex-lavender: #91cbff;
-  --hex-text: #f0f3f6;
-  --hex-subtext1: #d9dee3;
-  --hex-subtext0: #bdc4cc;
-  --hex-overlay2: #9ea7b3;
-  --hex-overlay1: #7a828e;
-  --hex-overlay0: #7a828e;
-  --hex-surface2: #525964;
-  --hex-surface1: #363d47;
-  --hex-surface0: #272b33;
-  --hex-base: #161b22;
-  --hex-mantle: #161b22;
-  --hex-crust: #0a0c10;
+  --hex-rosewater: #f0f6fc;
+  --hex-flamingo: #d1d7e0;
+  --hex-pink: #f778ba;
+  --hex-mauve: #d2a8ff;
+  --hex-red: #ff7b72;
+  --hex-maroon: #f85149;
+  --hex-peach: #ffa657;
+  --hex-yellow: #d29922;
+  --hex-green: #3fb950;
+  --hex-teal: #39c5cf;
+  --hex-sky: #a5d6ff;
+  --hex-sapphire: #79c0ff;
+  --hex-blue: #4493f8;
+  --hex-lavender: #79c0ff;
+  --hex-text: #f0f6fc;
+  --hex-subtext1: #d1d7e0;
+  --hex-subtext0: #9198a1;
+  --hex-overlay2: #9198a1;
+  --hex-overlay1: #9198a1;
+  --hex-overlay0: #656c76;
+  --hex-surface2: #656c76;
+  --hex-surface1: #3d444d;
+  --hex-surface0: #212830;
+  --hex-base: #151b23;
+  --hex-mantle: #151b23;
+  --hex-crust: #0d1117;
 
   /* Obsidian palette primitives. */
   --mono-0: rgb(var(--ctp-crust));
@@ -95,9 +95,9 @@ body.theme-dark {
   --color-base-70: var(--hex-subtext0);
   --color-base-100: var(--hex-text);
 
-  --accent-h: 212;
-  --accent-s: 100%;
-  --accent-l: 67%;
+  --accent-h: 214;
+  --accent-s: 93%;
+  --accent-l: 62%;
   --color-accent-hsl: var(--accent-h), var(--accent-s), var(--accent-l);
   --color-accent: rgb(var(--ctp-accent));
   --color-accent-1: rgb(var(--ctp-sapphire));
@@ -111,8 +111,8 @@ body.theme-dark {
   --background-secondary-alt: rgb(var(--ctp-crust));
   --background-modifier-hover: rgba(var(--ctp-text), 0.067);
   --background-modifier-active-hover: rgba(var(--ctp-accent), 0.2);
-  --background-modifier-border: rgb(var(--ctp-surface0));
-  --background-modifier-border-hover: rgb(var(--ctp-surface1));
+  --background-modifier-border: rgb(var(--ctp-surface1));
+  --background-modifier-border-hover: rgb(var(--ctp-surface2));
   --background-modifier-border-focus: rgb(var(--ctp-surface2));
   --background-modifier-form-field: rgba(var(--ctp-surface0), 0.7);
   --background-modifier-form-field-hover: rgba(var(--ctp-surface1), 0.7);
@@ -152,8 +152,8 @@ body.theme-dark {
   --text-faint: rgb(var(--ctp-overlay1));
   --text-on-accent: rgb(var(--ctp-crust));
   --text-on-accent-inverted: rgb(var(--ctp-text));
-  --text-error: rgb(var(--ctp-red));
-  --text-error-hover: rgb(var(--ctp-maroon));
+  --text-error: rgb(var(--ctp-maroon));
+  --text-error-hover: rgb(var(--ctp-red));
   --text-warning: rgb(var(--ctp-peach));
   --text-success: rgb(var(--ctp-green));
   --text-accent: rgb(var(--ctp-accent));
@@ -202,9 +202,9 @@ body.theme-dark {
   --italic-color: rgb(var(--ctp-flamingo));
 
   --code-background: rgb(var(--ctp-mantle));
-  --code-border-color: rgb(var(--ctp-surface0));
+  --code-border-color: rgb(var(--ctp-surface1));
   --code-bracket-background: rgba(var(--ctp-surface0), 0.7);
-  --code-normal: rgb(var(--ctp-subtext1));
+  --code-normal: rgb(var(--ctp-text));
   --code-comment: rgb(var(--ctp-overlay2));
   --code-function: rgb(var(--ctp-mauve));
   --code-important: rgb(var(--ctp-peach));
@@ -213,7 +213,7 @@ body.theme-dark {
   --code-property: rgb(var(--ctp-sapphire));
   --code-punctuation: rgb(var(--ctp-text));
   --code-string: rgb(var(--ctp-sky));
-  --code-tag: rgb(var(--ctp-green));
+  --code-tag: #7ee787;
   --code-value: rgb(var(--ctp-lavender));
 
   /* Prose components. */

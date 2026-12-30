@@ -22,11 +22,11 @@
     state: absent
   loop:
     - aura
-    - github-dark-default
+    - github-dark-high-contrast
 
-- name: Deploy GitHub Dark High Contrast CSS snippet
+- name: Deploy GitHub Dark CSS snippet
   ansible.builtin.copy:
-    src: github-dark-high-contrast.css
+    src: github-dark-default.css
     dest: "{{ obsidian_vault_path }}/.obsidian/snippets/{{ obsidian_snippet_name }}.css"
     mode: "0644"
     backup: true
@@ -56,14 +56,14 @@
     obsidian_enabled_css_snippets: >-
       {{
         (
-          (obsidian_appearance.enabledCssSnippets | default([]) | difference(['aura', 'github-dark-default']) | list)
+          (obsidian_appearance.enabledCssSnippets | default([]) | difference(['aura', 'github-dark-high-contrast']) | list)
           + [obsidian_snippet_name]
         )
         | unique
         | list
       }}
 
-- name: Enable GitHub Dark High Contrast CSS snippet
+- name: Enable GitHub Dark CSS snippet
   ansible.builtin.copy:
     content: |
       {{
@@ -72,7 +72,7 @@
             {
               'theme': 'obsidian',
               'cssTheme': '',
-              'accentColor': '#71b7ff',
+              'accentColor': '#4493f8',
               'enabledCssSnippets': obsidian_enabled_css_snippets
             },
             recursive=true

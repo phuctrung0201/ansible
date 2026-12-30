@@ -4,11 +4,11 @@ Personal **macOS** machine setup for:
 
 - [Fish](https://fishshell.com/) (default login shell — [Carapace](https://carapace.sh/) completions, [zoxide](https://github.com/ajeetdsouza/zoxide), vi mode, mise integration)
 - [mise](https://mise.jdx.dev/)
-- [Neovim](https://neovim.io/) with [LazyVim](https://www.lazyvim.org/) (GitHub Dark High Contrast, neo-tree float, language extras)
-- [Obsidian](https://obsidian.md/) (default theme with a managed GitHub Dark High Contrast CSS override)
+- [Neovim](https://neovim.io/) with [LazyVim](https://www.lazyvim.org/) (GitHub Dark, neo-tree float, language extras)
+- [Obsidian](https://obsidian.md/) (default theme with a managed GitHub Dark CSS override)
 - [Rift](https://github.com/acsandmann/rift) (tiling WM, configured with the niri-style scrolling layout)
 - [JankyBorders](https://github.com/FelixKratz/JankyBorders) (active-window border in the theme accent (GitHub blue) color)
-- [Ghostty](https://ghostty.org/) (terminal; GitHub Dark High Contrast theme and quick terminal) with [zmx](https://zmx.sh/) for session persistence
+- [Ghostty](https://ghostty.org/) (terminal; GitHub Dark theme and quick terminal) with [zmx](https://zmx.sh/) for session persistence
 - [Ardia](https://ardia.dev/) (Chromium-based browser with a vertical tab sidebar)
 - [LastPass CLI](https://github.com/lastpass/lastpass-cli) (`flpass` fuzzy picker via [fzf](https://github.com/junegunn/fzf))
 
@@ -40,7 +40,7 @@ Run a specific role:
 ansible-playbook main.yml --tags fish
 ```
 
-The Obsidian role installs the app, deploys the GitHub Dark High Contrast snippet to
+The Obsidian role installs the app, deploys the GitHub Dark snippet to
 `~/wiki/.obsidian/snippets/`, and installs a local plugin that keeps the native
 macOS traffic-light buttons hidden without revealing them on hover. It also
 installs the Mermaid Next plugin (pinned release) plus a small local plugin that
