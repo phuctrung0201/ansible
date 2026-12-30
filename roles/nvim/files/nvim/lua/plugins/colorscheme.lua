@@ -1,5 +1,5 @@
 return {
-  { "LazyVim/LazyVim", opts = { colorscheme = "github_dark_default" } },
+  { "LazyVim/LazyVim", opts = { colorscheme = "github_dark_high_contrast" } },
   {
     "projekt0n/github-nvim-theme",
     name = "github-theme",
@@ -16,8 +16,8 @@ return {
           },
         },
         groups = {
-          github_dark_default = {
-            -- The default is a solid grey (#6e7681) that makes comments unreadable.
+          github_dark_high_contrast = {
+            -- The default is a solid grey that makes comments unreadable.
             DiffText = { bg = "#533d11" },
           },
         },

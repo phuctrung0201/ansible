@@ -16,14 +16,17 @@
     state: directory
     mode: "0755"
 
-- name: Remove old theme CSS snippet
+- name: Remove old theme CSS snippets
   ansible.builtin.file:
-    path: "{{ obsidian_vault_path }}/.obsidian/snippets/aura.css"
+    path: "{{ obsidian_vault_path }}/.obsidian/snippets/{{ item }}.css"
     state: absent
+  loop:
+    - aura
+    - github-dark-default
 
-- name: Deploy GitHub Dark Default CSS snippet
+- name: Deploy GitHub Dark High Contrast CSS snippet
   ansible.builtin.copy:
-    src: github-dark-default.css
+    src: github-dark-high-contrast.css
     dest: "{{ obsidian_vault_path }}/.obsidian/snippets/{{ obsidian_snippet_name }}.css"
     mode: "0644"
     backup: true
@@ -53,14 +56,14 @@
     obsidian_enabled_css_snippets: >-
       {{
         (
-          (obsidian_appearance.enabledCssSnippets | default([]) | difference(['aura']) | list)
+          (obsidian_appearance.enabledCssSnippets | default([]) | difference(['aura', 'github-dark-default']) | list)
           + [obsidian_snippet_name]
         )
         | unique
         | list
       }}
 
-- name: Enable GitHub Dark Default CSS snippet
+- name: Enable GitHub Dark High Contrast CSS snippet
   ansible.builtin.copy:
     content: |
       {{
@@ -69,7 +72,7 @@
             {
               'theme': 'obsidian',
               'cssTheme': '',
-              'accentColor': '#58a6ff',
+              'accentColor': '#71b7ff',
               'enabledCssSnippets': obsidian_enabled_css_snippets
             },
             recursive=true

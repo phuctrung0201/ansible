@@ -4,9 +4,9 @@
 font-family = FiraCode Nerd Font Mono
 font-size = 16
 
-# Colors — GitHub Dark Default (built into Ghostty; sets background, foreground,
-# cursor, selection and the 16-color ANSI palette).
-theme = GitHub Dark Default
+# Colors — GitHub Dark High Contrast (built into Ghostty; sets background,
+# foreground, cursor, selection and the 16-color ANSI palette).
+theme = GitHub Dark High Contrast
 
 # Window and cursor. Hidden titlebar also hides the traffic-light buttons
 # (keeps rounded corners; resize with option+click-drag or the window manager).
