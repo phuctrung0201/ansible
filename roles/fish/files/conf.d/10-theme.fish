@@ -1,39 +1,42 @@
-# GitHub Dark colors — managed by Ansible.
-# Keywords/operators red, commands purple, strings light blue, comments grey.
+# Catppuccin Mocha colors — managed by Ansible.
+# Keywords mauve, commands blue, strings green, operators pink, comments grey.
 
-set -g fish_color_normal "#f0f6fc"
-set -g fish_color_command "#d2a8ff"
-set -g fish_color_keyword "#ff7b72"
-set -g fish_color_quote "#a5d6ff"
-set -g fish_color_redirection "#ff7b72"
-set -g fish_color_end "#ff7b72"
-set -g fish_color_error "#f85149"
-set -g fish_color_param "#f0f6fc"
-set -g fish_color_comment "#9198a1"
-set -g fish_color_gray "#9198a1"
-set -g fish_color_selection --background="#1e4273"
-set -g fish_color_search_match --background="#1e4273"
-set -g fish_color_option "#79c0ff"
-set -g fish_color_operator "#ff7b72"
-set -g fish_color_escape "#7ee787"
-set -g fish_color_autosuggestion "#9198a1"
-set -g fish_color_cancel "#f85149"
+set -g fish_color_normal "#cdd6f4"
+set -g fish_color_command "#89b4fa"
+set -g fish_color_keyword "#cba6f7"
+set -g fish_color_quote "#a6e3a1"
+set -g fish_color_redirection "#f5c2e7"
+set -g fish_color_end "#fab387"
+set -g fish_color_error "#f38ba8"
+set -g fish_color_param "#f2cdcd"
+set -g fish_color_comment "#7f849c"
+set -g fish_color_gray "#6c7086"
+set -g fish_color_selection --background="#45475a"
+set -g fish_color_search_match --background="#45475a"
+set -g fish_color_option "#a6e3a1"
+set -g fish_color_operator "#f5c2e7"
+set -g fish_color_escape "#eba0ac"
+set -g fish_color_autosuggestion "#6c7086"
+set -g fish_color_cancel "#f38ba8"
 set -g fish_color_valid_path
-set -g fish_pager_color_progress "#9198a1"
-set -g fish_pager_color_prefix "#4493f8" --bold
-set -g fish_pager_color_completion "#f0f6fc"
-set -g fish_pager_color_description "#9198a1"
-set -g fish_pager_color_selected_background --background="#1e4273"
+set -g fish_pager_color_progress "#6c7086"
+set -g fish_pager_color_prefix "#89b4fa" --bold
+set -g fish_pager_color_completion "#cdd6f4"
+set -g fish_pager_color_description "#6c7086"
+set -g fish_pager_color_selected_background --background="#45475a"
 
 # Prompt colors (referenced by 20-prompt.fish)
-set -g fish_color_cwd "#4493f8"
-set -g fish_color_vcs "#d2a8ff"
+set -g fish_color_cwd "#89b4fa"
+set -g fish_color_vcs "#cba6f7"
 
 # vi-mode indicator colors (referenced by 20-prompt.fish)
 # normal=blue, insert=green, replace=red, visual=yellow.
-set -g fish_mode_color_insert  "#3fb950"
-set -g fish_mode_color_default "#4493f8"
-set -g fish_mode_color_replace "#f85149"
-set -g fish_mode_color_visual  "#d29922"
+set -g fish_mode_color_insert  "#a6e3a1"
+set -g fish_mode_color_default "#89b4fa"
+set -g fish_mode_color_replace "#f38ba8"
+set -g fish_mode_color_visual  "#f9e2af"
 # Foreground for the mini.nvim-style mode block (dark text on colored bg).
-set -g fish_mode_fg "#0d1117"
+set -g fish_mode_fg "#1e1e2e"
+
+# bat (also the pager for git)
+set -gx BAT_THEME "Catppuccin Mocha"

@@ -1,31 +1,31 @@
-# GitHub Dark theme — managed by Ansible.
+# Catppuccin Mocha theme — managed by Ansible.
 gui:
   nerdFontsVersion: "3"
   theme:
     activeBorderColor:
-      - "#4493f8"
+      - "#89b4fa"
       - bold
     inactiveBorderColor:
-      - "#3d444d"
+      - "#a6adc8"
     searchingActiveBorderColor:
-      - "#d29922"
+      - "#f9e2af"
     optionsTextColor:
-      - "#4493f8"
+      - "#89b4fa"
     selectedLineBgColor:
-      - "#1e4273"
+      - "#45475a"
     inactiveViewSelectedLineBgColor:
-      - "#212830"
+      - "#313244"
     cherryPickedCommitFgColor:
-      - "#4493f8"
+      - "#89b4fa"
     cherryPickedCommitBgColor:
-      - "#212830"
+      - "#313244"
     markedBaseCommitFgColor:
-      - "#0d1117"
+      - "#1e1e2e"
     markedBaseCommitBgColor:
-      - "#d29922"
+      - "#f9e2af"
     unstagedChangesColor:
-      - "#f85149"
+      - "#f38ba8"
     defaultFgColor:
-      - "#f0f6fc"
+      - "#cdd6f4"
   authorColors:
-    "*": "#d2a8ff"
+    "*": "#b4befe"

@@ -1,4 +1,4 @@
--- LazyVim's `auto` theme picks up the lualine theme shipped with github-theme.
+-- LazyVim's `auto` theme picks up the lualine theme shipped with catppuccin.
 return {
   "nvim-lualine/lualine.nvim",
   opts = function(_, opts)
