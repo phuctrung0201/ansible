@@ -2,6 +2,7 @@
 
 # Font
 font-family = FiraCode Nerd Font Mono
+font-size = 16
 
 # Colors
 theme = Catppuccin Mocha
